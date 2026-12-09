@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your BabyReveal AI account and data</title>
+<meta name="description" content="How to delete your BabyReveal AI account and the data linked to it, in the app or by email.">
+<!--
+  Account-deletion request page — approved text, effective 9 December 2026.
+  This is the public page behind the account-deletion URL registered with Google Play.
+
+  No form posts anywhere: no backend, no endpoint, no data collection. This is deliberate.
+
+  Corrected 2026-12-09 after the independent legal review V6.2.4:
+  - local photo selection IS active in the release, on the device only;
+  - account deletion, installation deletion and local deletion are now separated;
+  - the email route is a manual procedure and makes no remote local-deletion promise;
+  - Gmail is named as the mailbox provider.
+-->
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px 20px 64px;
+    background: #f6f5f1; color: #4f6052;
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    overflow-x: hidden;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  .brand { color: #314537; font-weight: 600; font-size: 20px; margin-bottom: 28px; }
+  h1 { color: #263b32; font-size: 30px; line-height: 1.25; margin: 0 0 12px; }
+  h2 { color: #314537; font-size: 19px; line-height: 1.35; margin: 32px 0 8px; }
+  p, li { margin: 8px 0; }
+  ul, ol { padding-left: 22px; }
+  .meta { color: #536452; font-size: 14px; margin-bottom: 24px; }
+  .card { border: 1px solid #d6ddd3; border-radius: 12px; padding: 16px; margin: 12px 0; background: #fbfaf7; }
+  .notice { background: #e9ede5; border-radius: 12px; padding: 14px; margin: 16px 0; color: #4f6052; font-size: 15px; }
+  .steps li { margin: 10px 0; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #e9ede5; border-radius: 4px; padding: 1px 5px; font-size: 14px; color: #263b32; overflow-wrap: anywhere; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 15px; table-layout: fixed; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #d6ddd3; vertical-align: top; overflow-wrap: anywhere; word-break: break-word; }
+  th { color: #314537; font-weight: 600; }
+  a { color: #314537; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #d6ddd3; font-size: 14px; color: #536452; }
+  .draft { border: 2px dashed #943e37; color: #943e37; padding: 12px 14px; border-radius: 10px; margin-bottom: 24px; font-size: 14px; }
+  .lang { margin-top: 56px; padding-top: 28px; border-top: 2px solid #d6ddd3; }
+  @media (max-width:600px){
+    body { padding:22px 14px 48px; }
+    table { table-layout:auto; font-size:13.5px; }
+    th, td { padding:6px 6px; overflow-wrap:break-word; word-break:normal; }
+    td code, th code { word-break:break-all; }
+    h1 { font-size:26px; }
+  }
+  .langnav { display:flex; gap:16px; margin:0 0 20px; font-size:14px; }
+  .langnav a { padding:6px 10px; border:1px solid #d6ddd3; border-radius:8px; text-decoration:none; }
+  .langnav a:focus-visible { outline:3px solid #496b55; outline-offset:2px; }
+  .precedence { font-size: 13px; color: #536452; margin-top: 6px; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="langnav" aria-label="Language / Limbă">
+    <a href="#english">English</a>
+    <a href="#romana" lang="ro">Română</a>
+  </nav>
+
+  <div class="brand" id="english">BabyReveal AI</div>
+  <h1>Delete your account and data</h1>
+  <p class="meta">Applies to the Android app <code>com.unciuleanulabs.babyreveal</code>, provided by Marius Unciuleanu (brand: Unciuleanu Labs), Romania. Last updated 9 December 2026.</p>
+
+  <p>There are two ways to delete your BabyReveal AI account: in the app, or by email. Local data on
+  your phone is separate, and only the in-app actions or an uninstall can remove it.</p>
+
+  <h2>Option 1 — Delete it in the app</h2>
+  <ol class="steps">
+    <li>Open BabyReveal AI and sign in with the Google account you used before.</li>
+    <li>Open the <strong>Account</strong> tab.</li>
+    <li>Choose <strong>Delete account and data</strong>.</li>
+    <li>Re-authenticate with Google when asked. This proves the request comes from the account owner.</li>
+    <li>Type <code>DELETE</code> and confirm.</li>
+  </ol>
+  <div class="notice">
+    Deletion runs in this order: your local records first, then the Firebase account. If outstanding
+    work must be resolved first, the app stops before it deletes anything and tells you.
+  </div>
+
+  <h2>Option 2 — Ask by email (manual procedure)</h2>
+  <ol class="steps">
+    <li>Write to <a href="mailto:unciuleanu.labs@gmail.com?subject=Account%20deletion%20request">unciuleanu.labs@gmail.com</a> from the address linked to your account, with the subject “Account deletion request”.</li>
+    <li>State the account email. We may ask you to confirm through the same Google account. We never ask for your password.</li>
+    <li>We check that you control the account. If we cannot verify it, we tell you and ask for what is needed.</li>
+    <li>We delete that exact Firebase user record in the Firebase console or with the Admin SDK, and confirm that the identifier no longer exists.</li>
+    <li>We reply with what was deleted and the date. Firebase then removes the data from its live and backup systems within 180 days.</li>
+  </ol>
+  <div class="notice">
+    <strong>We cannot delete data on your phone from a distance.</strong> The app has no remote-wipe
+    channel. An email request removes the Firebase account record only. It cannot remove local
+    records, drafts, photo copies or the installation ID on your device. For those, use the in-app
+    actions or uninstall the app.
+  </div>
+  <p>We answer within one month of receiving the request. If the request is complex or we receive many
+  requests, we may extend this by two further months and we tell you within the first month, with the
+  reasons (art. 12(3) GDPR).</p>
+
+  <h2>Three scopes, three different effects</h2>
+  <table>
+    <thead><tr><th>Action</th><th>Removes</th><th>Does not remove</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Delete local sample data</strong></td><td>This account’s local sample records, drafts and app-owned photo copies on this device</td><td>The Firebase account, the installation ID, your Google account</td></tr>
+      <tr><td><strong>Delete account and data</strong></td><td>The Firebase user record and this account’s local records and copies on this device</td><td>The installation ID, your Google account, records Google keeps</td></tr>
+      <tr><td><strong>Uninstall or clear app storage</strong></td><td>All app data on this device, including the installation ID value</td><td>The Firebase user record (delete the account first), your Google account</td></tr>
+    </tbody>
+  </table>
+
+  <h2>What is not deleted</h2>
+  <ul>
+    <li><strong>Your Google account.</strong> Deleting your BabyReveal AI account does not delete your Google account.</li>
+    <li><strong>Photos in your own gallery.</strong> The app never owns them; it only holds its own temporary copy.</li>
+    <li><strong>Records Google or Google Play keeps</strong> under their own policies.</li>
+  </ul>
+
+  <h2>What the app stores on your device</h2>
+  <p>If you select photos, the app copies them into its private storage for local validation and
+  display. No photo is uploaded. The app deletes its own copies when you delete local data, delete the
+  account, withdraw consent or reset the flow. It also expires an unfinished draft after 24 hours and
+  sweeps its own cache copies older than one hour. Cleanup is best-effort: an expired draft can remain
+  if the app is never opened again.</p>
+  <p>The Firebase SDK keeps your signed-in state in the app’s private storage. The app excludes that
+  storage from Android cloud backup and device-to-device transfer. Signing out or deleting the
+  account removes it.</p>
+
+  <h2>Your rights</h2>
+  <p>You can ask for access, correction, erasure, restriction, portability or object to processing.
+  Write to the address below. Requests are free. We answer within one month, extendable by two
+  further months for complex or numerous requests. You can also complain to a supervisory authority;
+  in Romania this is ANSPDCP (<a href="https://www.dataprotection.ro">dataprotection.ro</a>).</p>
+
+  <h2>Contact</h2>
+  <p>Marius Unciuleanu (brand: Unciuleanu Labs) — <a href="mailto:unciuleanu.labs@gmail.com">unciuleanu.labs@gmail.com</a>. The mailbox is Gmail, a Google service; Google’s own terms apply to it.</p>
+
+  <footer>
+    BabyReveal AI is for adults aged 18 and over. Its visualisations are entertainment, not genetic or scientific predictions.
+  </footer>
+
+  <!-- ===================== ROMÂNĂ ===================== -->
+  <section class="lang" lang="ro" id="romana">
+    <div class="brand">BabyReveal AI</div>
+    <h1>Șterge contul și datele tale</h1>
+    <p class="meta">Se aplică aplicației Android <code>com.unciuleanulabs.babyreveal</code>, oferită de Marius Unciuleanu (brand: Unciuleanu Labs), România. Ultima actualizare: 9 decembrie 2026.</p>
+    <p class="precedence">Versiunea în engleză prevalează dacă cele două texte diferă.</p>
+
+    <p>Poți șterge contul BabyReveal AI în două moduri: în aplicație sau prin email. Datele locale de
+    pe telefon sunt separate și doar acțiunile din aplicație sau dezinstalarea le pot elimina.</p>
+
+    <h2>Opțiunea 1 — șterge din aplicație</h2>
+    <ol class="steps">
+      <li>Deschide BabyReveal AI și autentifică-te cu contul Google folosit anterior.</li>
+      <li>Deschide fila <strong>Cont</strong>.</li>
+      <li>Alege <strong>Șterge contul și datele</strong>.</li>
+      <li>Reautentifică-te cu Google când ți se cere. Asta dovedește că cererea vine de la proprietarul contului.</li>
+      <li>Scrie <code>DELETE</code> și confirmă.</li>
+    </ol>
+    <div class="notice">
+      Ștergerea se face în această ordine: întâi datele locale, apoi contul Firebase. Dacă există
+      lucrări nerezolvate, aplicația se oprește înainte să șteargă ceva și îți spune.
+    </div>
+
+    <h2>Opțiunea 2 — cere prin email (procedură manuală)</h2>
+    <ol class="steps">
+      <li>Scrie la <a href="mailto:unciuleanu.labs@gmail.com?subject=Account%20deletion%20request">unciuleanu.labs@gmail.com</a> de la adresa legată de cont, cu subiectul „Account deletion request”.</li>
+      <li>Indică emailul contului. Putem cere confirmarea prin același cont Google. Nu îți cerem niciodată parola.</li>
+      <li>Verificăm că tu controlezi contul. Dacă nu putem verifica, îți spunem și cerem ce este necesar.</li>
+      <li>Ștergem exact acea înregistrare de utilizator Firebase din consola Firebase sau cu Admin SDK și confirmăm că identificatorul nu mai există.</li>
+      <li>Răspundem cu ce s-a șters și cu data. Firebase elimină apoi datele din live și backup în 180 de zile.</li>
+    </ol>
+    <div class="notice">
+      <strong>Nu putem șterge de la distanță datele de pe telefon.</strong> Aplicația nu are canal de
+      ștergere la distanță. O cerere prin email elimină doar înregistrarea contului Firebase. Nu poate
+      elimina înregistrările locale, schițele, copiile de fotografii sau identificatorul de instalare
+      de pe dispozitiv. Pentru ele, folosește acțiunile din aplicație sau dezinstalează aplicația.
+    </div>
+    <p>Răspundem în o lună de la primirea cererii. Dacă cererea este complexă sau primim multe cereri,
+    putem prelungi cu două luni suplimentare și îți spunem în prima lună, cu motivele (art. 12(3) GDPR).</p>
+
+    <h2>Trei scopuri, trei efecte diferite</h2>
+    <table>
+      <thead><tr><th>Acțiune</th><th>Elimină</th><th>Nu elimină</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Șterge datele locale</strong></td><td>Înregistrările locale ale acestui cont, schițele și copiile de fotografii deținute de aplicație pe acest dispozitiv</td><td>Contul Firebase, identificatorul de instalare, contul Google</td></tr>
+        <tr><td><strong>Șterge contul și datele</strong></td><td>Înregistrarea de utilizator Firebase și înregistrările locale și copiile acestui cont de pe dispozitiv</td><td>Identificatorul de instalare, contul Google, înregistrările păstrate de Google</td></tr>
+        <tr><td><strong>Dezinstalare sau golirea stocării</strong></td><td>Toate datele aplicației de pe dispozitiv, inclusiv valoarea identificatorului de instalare</td><td>Înregistrarea de utilizator Firebase (șterge întâi contul), contul Google</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Ce nu se șterge</h2>
+    <ul>
+      <li><strong>Contul tău Google.</strong> Ștergerea contului BabyReveal AI nu șterge contul Google.</li>
+      <li><strong>Fotografiile din galeria ta.</strong> Aplicația nu le deține; are doar copia ei temporară.</li>
+      <li><strong>Înregistrările păstrate de Google sau Google Play</strong> conform propriilor politici.</li>
+    </ul>
+
+    <h2>Ce păstrează aplicația pe dispozitiv</h2>
+    <p>Dacă selectezi fotografii, aplicația le copiază în spațiul ei privat pentru validare și afișare
+    locală. Nicio fotografie nu este încărcată. Aplicația șterge copiile ei când ștergi datele locale,
+    ștergi contul, retragi consimțământul sau resetezi fluxul. Expiră și o schiță nefinalizată după 24
+    de ore și curăță copiile din cache mai vechi de o oră. Curățarea este cu efort rezonabil: o schiță
+    expirată poate rămâne dacă aplicația nu mai este deschisă.</p>
+    <p>SDK-ul Firebase păstrează starea de autentificare în spațiul privat al aplicației. Aplicația
+    exclude acel spațiu de la backup-ul cloud Android și de la transferul între dispozitive.
+    Deconectarea sau ștergerea contului îl elimină.</p>
+
+    <h2>Drepturile tale</h2>
+    <p>Poți cere acces, rectificare, ștergere, restricționare, portabilitate sau te poți opune
+    prelucrării. Scrie la adresa de mai jos. Cererile sunt gratuite. Răspundem în o lună, cu
+    prelungire de două luni pentru cereri complexe sau numeroase. Poți depune și plângere la o
+    autoritate de supraveghere; în România, ANSPDCP (<a href="https://www.dataprotection.ro">dataprotection.ro</a>).</p>
+
+    <h2>Contact</h2>
+    <p>Marius Unciuleanu (brand: Unciuleanu Labs) — <a href="mailto:unciuleanu.labs@gmail.com">unciuleanu.labs@gmail.com</a>. Căsuța este Gmail, un serviciu Google; i se aplică termenii Google.</p>
+
+    <footer>
+      BabyReveal AI se adresează adulților de 18 ani și peste. Vizualizările sale sunt divertisment,
+      nu predicții genetice sau științifice.
+    </footer>
+  </section>
+</main>
+</body>
+</html>
